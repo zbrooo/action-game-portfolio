@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="格斗游戏demo：Godot 俯视角动作游戏，在线试玩皇后战。">
+<meta property="og:title" content="格斗游戏demo">
+<meta property="og:description" content="浏览器试玩 · 皇后战">
+<link rel="icon" href="./game/game.icon.png">
+<title>格斗游戏demo</title>
+<link rel="stylesheet" href="./style.css">
+<script defer src="./game-info.js?v=light-1"></script>
+<script defer src="./game/game.js"></script>
+<script defer src="./play.js?v=light-1"></script>
+</head>
+<body>
+<main>
+<h1 class="sr-only">格斗游戏demo</h1>
+<section id="screen" aria-label="格斗游戏demo 游戏画面">
+<canvas id="canvas" width="960" height="600" tabindex="0" aria-label="游戏画布"></canvas>
+<div id="entry">
+<div class="boot">
+<button type="button" id="play">开始游戏</button>
+<p id="note" role="status" aria-live="polite"></p>
+<progress id="progress" value="0" max="100" aria-label="游戏加载进度" hidden></progress>
+</div>
+</div>
+</section>
+<nav class="actions"><a href="../">返回作品页 · 实机演示</a><button id="full" type="button" disabled hidden>全屏</button></nav>
+<footer><a href="./credits.html">引擎与字体许可</a></footer>
+</main>
+</body>
+</html>
