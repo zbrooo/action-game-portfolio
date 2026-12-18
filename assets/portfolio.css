@@ -32,3 +32,15 @@ progress[hidden],.status:empty{display:none}
 @media(max-width:560px){:root{--edge:16px}.layout{width:calc(100% - 28px);padding-top:29px}.heading{gap:12px}.crest{width:20px;height:20px;flex-basis:20px}.crest::after{inset:7px}.section-head,.windows-head{gap:9px;padding:12px}.button{font-size:.8rem;min-height:39px;gap:5px;padding:7px 9px}.button svg{width:15px;height:15px}.windows{margin-top:14px}progress{width:calc(100% - 24px);margin-inline:12px}.status{margin-inline:12px}}
 @media(max-width:325px){.windows h2 svg,.button svg{display:none}}
 @media(prefers-reduced-motion:reduce){.button{transition:none}.button:not(:disabled):hover{transform:none}}
+
+.gallery{margin-top:clamp(27px,5vw,47px)}
+.gallery h2{margin:0 0 13px;font-size:clamp(1.15rem,3.2vw,1.55rem);font-weight:780;letter-spacing:-.03em}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,2vw,16px);list-style:none;padding:0;margin:0}
+.shot{display:block;overflow:hidden;border-radius:14px;border:1px solid var(--border);background:var(--panel);text-decoration:none;color:var(--text);box-shadow:0 10px 25px #0004;transition:border-color .18s,transform .18s}
+.shot:hover,.shot:focus-visible{border-color:var(--gold);transform:translateY(-2px)}
+.shot:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.shot img{width:100%;height:auto;aspect-ratio:8/5;display:block;object-fit:cover;background:#0c1116}
+.shot-title{display:flex;align-items:center;justify-content:space-between;gap:7px;padding:9px 11px;font-size:clamp(.81rem,1.8vw,.93rem);font-weight:690}
+.shot-title svg{width:15px;height:15px;color:var(--gold)}
+@media(max-width:650px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.shot{border-radius:11px}}
+@media(prefers-reduced-motion:reduce){.shot{transition:none}.shot:hover,.shot:focus-visible{transform:none}}
