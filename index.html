@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="dark">
   <meta name="description" content="动作游戏demo和拆解案 — 俯视角动作游戏策划作品集，包含皇后战实机演示、Windows 试玩版、游戏截图、战斗设计思路、Boss 战拆解案与个人简历。">
   <title>动作游戏demo和拆解案</title>
-  <link rel="stylesheet" href="./assets/portfolio.css?v=portfolio-static-queen-01">
+  <link rel="stylesheet" href="./assets/portfolio.css?v=queen-phases-02">
   <script defer src="./assets/windows-download.js"></script>
 </head>
 <body>
@@ -113,12 +113,67 @@
               <p>以武器切换承载进攻与位移，让玩家能够根据 Boss 的出招节奏主动决定拉近或拉开距离，减少单纯追击和被动跑图的时间，提升招式之间的连贯性与战斗交互密度。</p>
             </div>
           </article>
-          <article class="design-item">
+          <article class="design-item boss-design">
             <h3>Boss 设计</h3>
             <div class="design-copy">
-              <p>以国际象棋皇后为原型，把棋盘上的直线压迫、方向控制转化为冲撞、扫射激光与分身夹击等空间型攻击，使 Boss 的技能表现与场地主题保持一致。</p>
-              <p><strong>一阶段：建立认知。</strong> 以单次冲撞、单束激光、下砸及王权剑等技能，让玩家熟悉攻击前摇、危险范围和反击窗口。冲撞和落点在出手前锁定，预警范围与伤害判定对应，保证受击结果可以被理解。</p>
-              <p><strong>二阶段：打破惯性。</strong> 将单次冲撞升级为四连冲撞，激光由单束升级为四向扫射，并加入三连下砸与分身夹击。通过缩短攻击间隔、连续锁定以及组合不同的空间压力，要求玩家重新规划走位、管理闪避体力，并在技能间隙寻找进攻机会。转阶段的铸金演出、场景明暗与音乐变化同步提示战斗节奏的变化，而不是只提高 Boss 血量和伤害。</p>
+              <p>我把国际象棋皇后对直线和斜线的控制，转化为棋盘上的冲撞、激光扫射和分身夹击。玩家需要同时判断皇后的出招方向和自己的退路。</p>
+              <p>第一阶段让玩家学会看预警，躲过一次冲撞就能追上去反击。第二阶段保留相同的起手动作，但皇后会在冲撞后转身，再次锁定玩家。此时如果急着贴身，就可能迎面撞上下一冲。</p>
+            </div>
+            <div class="phase-comparison" id="boss-phases">
+              <table class="phase-table">
+                <caption>Boss 两阶段技能对比</caption>
+                <thead><tr><th scope="col">招式</th><th scope="col">第一阶段</th><th scope="col">第二阶段</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row"><a href="#boss-charge">冲撞<span aria-hidden="true">↓</span></a></th><td>锁定方向后直冲至墙边</td><td>四连冲撞，每次重新锁定玩家位置</td></tr>
+                  <tr><th scope="row"><a href="#boss-laser">激光<span aria-hidden="true">↓</span></a></th><td>单束顺时针扫射，每秒 50°</td><td>四束同时顺时针扫射，每秒 80°</td></tr>
+                  <tr><th scope="row"><a href="#boss-slam">下砸<span aria-hidden="true">↓</span></a></th><td>单次下砸，提前 0.6 秒提示落点</td><td>三连下砸，每次锁定新落点，预警依次为 0.5、0.4、0.35 秒</td></tr>
+                  <tr><th scope="row"><a href="#boss-sword">王权剑<span aria-hidden="true">↓</span></a></th><td>连射 5 把银剑，间隔 0.25 秒</td><td>连射 7 把金剑，间隔仍为 0.25 秒</td></tr>
+                </tbody>
+              </table>
+              <figure class="phase-pair" id="boss-charge">
+                <figcaption>
+                  <h4>冲撞</h4>
+                  <button type="button" hidden data-toggle aria-label="播放冲撞对比动图">播放</button>
+                  <a href="./phases/charge.gif" target="_blank" rel="noopener" aria-label="放大查看冲撞对比动图">放大 <span aria-hidden="true">↗</span></a>
+                </figcaption>
+                <div class="phase-screen">
+                  <img loading="lazy" width="1056" height="330" src="./phases/charge.webp" alt="冲撞对比，左侧第一阶段单次直冲，右侧第二阶段连续四冲">
+                  <div aria-hidden="true"><span>第一阶段<b>单次直冲</b></span><span>第二阶段<b>连续四冲</b></span></div>
+                </div>
+              </figure>
+              <figure class="phase-pair" id="boss-laser">
+                <figcaption>
+                  <h4>激光</h4>
+                  <button type="button" hidden data-toggle aria-label="播放激光对比动图">播放</button>
+                  <a href="./phases/laser.gif" target="_blank" rel="noopener" aria-label="放大查看激光对比动图">放大 <span aria-hidden="true">↗</span></a>
+                </figcaption>
+                <div class="phase-screen">
+                  <img loading="lazy" width="1056" height="330" src="./phases/laser.webp" alt="激光对比，左侧第一阶段单束扫射，右侧第二阶段四向扫射">
+                  <div aria-hidden="true"><span>第一阶段<b>单束扫射</b></span><span>第二阶段<b>四向扫射</b></span></div>
+                </div>
+              </figure>
+              <figure class="phase-pair" id="boss-slam">
+                <figcaption>
+                  <h4>下砸</h4>
+                  <button type="button" hidden data-toggle aria-label="播放下砸对比动图">播放</button>
+                  <a href="./phases/slam.gif" target="_blank" rel="noopener" aria-label="放大查看下砸对比动图">放大 <span aria-hidden="true">↗</span></a>
+                </figcaption>
+                <div class="phase-screen">
+                  <img loading="lazy" width="1056" height="330" src="./phases/slam.webp" alt="下砸对比，左侧第一阶段单次下砸，右侧第二阶段三连下砸">
+                  <div aria-hidden="true"><span>第一阶段<b>单次下砸</b></span><span>第二阶段<b>三连下砸</b></span></div>
+                </div>
+              </figure>
+              <figure class="phase-pair" id="boss-sword">
+                <figcaption>
+                  <h4>王权剑</h4>
+                  <button type="button" hidden data-toggle aria-label="播放王权剑对比动图">播放</button>
+                  <a href="./phases/sword.gif" target="_blank" rel="noopener" aria-label="放大查看王权剑对比动图">放大 <span aria-hidden="true">↗</span></a>
+                </figcaption>
+                <div class="phase-screen">
+                  <img loading="lazy" width="1056" height="330" src="./phases/sword.webp" alt="王权剑对比，左侧第一阶段银剑五连射，右侧第二阶段金剑七连射">
+                  <div aria-hidden="true"><span>第一阶段<b>银剑五连射</b></span><span>第二阶段<b>金剑七连射</b></span></div>
+                </div>
+              </figure>
             </div>
           </article>
           <article class="design-item">
@@ -164,6 +219,72 @@
   </div>
   <script>
     (() => {
+
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+      const canObserve = 'IntersectionObserver' in window;
+      if (canObserve && !reducedMotion.matches) {
+        const reveal = new IntersectionObserver(entries => {
+          for (const entry of entries) {
+            if (!entry.isIntersecting) continue;
+            reveal.unobserve(entry.target);
+            entry.target.classList.add('scroll-in');
+            entry.target.addEventListener('animationend', () => entry.target.classList.remove('scroll-in'), {once:true});
+          }
+        });
+        document.querySelectorAll('.windows, .gallery, .design > .section-head, .design-item, .phase-table, .phase-pair, .document-section').forEach(block => {
+          if (block.getBoundingClientRect().top >= window.innerHeight) reveal.observe(block);
+        });
+      }
+
+      // Each split-screen GIF keeps the two attacks in sync, including the recovery time.
+      document.querySelectorAll('.phase-pair').forEach(pair => {
+        const screen = pair.querySelector('.phase-screen');
+        const control = pair.querySelector('button');
+        const name = pair.querySelector('h4').textContent;
+        const url = pair.querySelector('a').href;
+        let visible = !canObserve;
+        let enabled = canObserve && !reducedMotion.matches;
+        let motion = null;
+        control.hidden = false;
+        function render() {
+          const play = visible && enabled && !document.hidden;
+          control.textContent = play ? '停止' : '播放';
+          control.setAttribute('aria-label', control.textContent + name + '对比动图');
+          if (!play) {
+            motion?.remove();
+            motion = null;
+          } else if (!motion) {
+            const img = new Image();
+            img.className = 'motion';
+            img.alt = '';
+            img.onload = () => img.classList.add('ready');
+            img.onerror = () => {
+              if (motion !== img) return;
+              enabled = false;
+              render();
+              control.textContent = '重试';
+            };
+            motion = img;
+            screen.append(img);
+            img.src = url;
+          }
+        }
+        control.addEventListener('click', () => {
+          enabled = !motion;
+          visible = true;
+          render();
+        });
+        if (canObserve) {
+          new IntersectionObserver(([entry]) => {
+            visible = entry.isIntersecting;
+            render();
+          }).observe(screen);
+        }
+        document.addEventListener('visibilitychange', render);
+        reducedMotion.addEventListener('change', event => {
+          if (event.matches) { enabled = false; render(); }
+        });
+      });
 
       // The original still is never swapped out. Only a moving mouse can start a preview.
       let activePreview = null;

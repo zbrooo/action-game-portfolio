@@ -388,3 +388,53 @@ video{border-radius:11px;max-height:72vh;background:#07090d}
   .heading::before{left:81%;width:510px}
   .heading::after{background:linear-gradient(90deg,#101215fc,#141619df 35%,#19181c99 56%,#0a0a0c18 84%,#110f126e)}
 }
+
+
+/* Shared timeline for both phases of each attack. */
+.phase-comparison{grid-column:1/-1;min-width:0;--ice:#b8d9fa}
+.phase-table{border-collapse:separate;border-spacing:0;table-layout:fixed;width:100%;font-size:.94rem;color:#e3e3e4;line-height:1.7}
+.phase-table caption{font-size:1.14rem;font-weight:700;text-align:left;color:var(--gold-light);padding:8px 0 14px}
+.phase-table :is(th,td){padding:13px 16px;text-align:left;border-bottom:1px solid #e9d8ba21}
+.phase-table thead th{background:#ffffff07;font-weight:650}
+.phase-table tr>:first-child{width:17%}
+.phase-table tr>:nth-child(2){background:#8dbef408}
+.phase-table tr>:nth-child(3){background:#eac18408;border-left:1px solid #e9d8ba17}
+.phase-table thead th:first-child{border-radius:9px 0 0 0}
+.phase-table thead th:nth-child(2){color:var(--ice);background:#789abc24}
+.phase-table thead th:last-child{color:var(--gold-light);background:#c58f4226;border-radius:0 9px 0 0}
+.phase-table a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;white-space:nowrap}
+.phase-table a span{font-weight:400;color:var(--gold)}
+.phase-table a:hover{color:var(--gold-light)}
+.phase-pair{margin:26px 0 0}
+.phase-pair figcaption{display:flex;align-items:center;gap:6px;margin-bottom:9px}
+.phase-pair h4{display:flex;align-items:center;gap:10px;font-size:1.05rem;letter-spacing:.04em;margin:0 auto 0 0}
+.phase-pair h4::before{content:"";height:6px;width:6px;background:var(--gold);transform:rotate(45deg);margin-left:2px}
+.phase-pair :is(button,a){border:1px solid #ffffff24;border-radius:7px;background:#10131780;color:#e3dfd8;cursor:pointer;text-decoration:none;font:inherit;font-size:.82rem;line-height:1.4;padding:6px 12px}
+.phase-pair :is(button,a):hover{border-color:var(--gold);color:var(--gold-light)}
+.phase-screen{position:relative;overflow:hidden;border-radius:10px;background:#101317;border:1px solid #ffffff1f}
+.phase-screen img{display:block;width:100%;height:auto;aspect-ratio:16/5}
+.phase-screen .motion{position:absolute;inset:0 0 auto;opacity:0}
+.phase-screen .motion.ready{opacity:1}
+.phase-screen::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:3px;transform:translateX(-50%);background:#14171b}
+.phase-screen div{display:grid;grid-template-columns:1fr 1fr;font-size:.86rem}
+.phase-screen span{display:flex;align-items:center;justify-content:center;gap:12px;padding:10px 2px;color:var(--ice);background:#789abc18}
+.phase-screen span+span{color:var(--gold-light);background:#c58f4218}
+.phase-screen b{font-weight:500;color:#efede9}
+@media(max-width:650px){
+ .boss-design{grid-template-columns:minmax(0,1fr)}
+ .phase-comparison{margin-inline:-8px}
+ .phase-table{font-size:.83rem;line-height:1.55}
+ .phase-table :is(th,td){padding:10px 7px}
+ .phase-table tr>:first-child{width:4.6em}
+ .phase-table a span{display:none}
+ .phase-table a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--gold)}
+ .phase-screen div{font-size:.78rem}
+ .phase-screen span{gap:4px;flex-wrap:wrap;padding:7px 2px}
+ .phase-pair{margin-top:20px}
+ .phase-pair :is(button,a){padding:7px 11px}
+}
+@media(max-width:390px){.phase-screen span{flex-direction:column;gap:0}}
+@media(prefers-reduced-motion:no-preference){
+ .scroll-in{animation:arrive .55s cubic-bezier(.21,.68,.32,1) both}
+ @keyframes arrive{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+}
