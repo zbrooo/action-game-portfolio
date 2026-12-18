@@ -4,74 +4,154 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="格斗游戏 Demo：皇后战实机演示、Windows 试玩版与技能截图。">
-  <title>格斗游戏 Demo</title>
-  <link rel="stylesheet" href="./assets/portfolio.css?v=gallery">
+  <meta name="description" content="苔庭 · 最后一箭 — 俯视角动作游戏策划作品集，包含皇后战实机演示、Windows 试玩版、游戏截图与战斗设计思路。">
+  <title>苔庭 · 最后一箭 | 动作策划作品集</title>
+  <link rel="stylesheet" href="./assets/portfolio.css?v=portfolio-20261218">
   <script defer src="./assets/windows-download.js"></script>
 </head>
 <body>
-  <main class="layout">
-    <header class="heading"><span class="crest" aria-hidden="true"></span><h1>格斗游戏 <em>Demo</em></h1></header>
-    <section id="video" class="card feature" aria-labelledby="gameplay">
-      <div class="section-head">
-        <h2 id="gameplay">实机演示</h2>
-        <a class="button outline" href="./queen-fight.mp4" download="皇后战实机演示.mp4">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg> 下载原画 MP4
-        </a>
-      </div>
-      <video controls playsinline preload="none" aria-label="皇后战实机演示" poster="./queen-poster.jpg" src="./queen-fight-light.mp4"></video>
-    </section>
-    <section id="windows" class="card windows" data-win-card aria-labelledby="windows-title">
-      <div class="windows-head">
-        <h2 id="windows-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3zM3 7V4h18v3M9 12h6"/></svg> Windows 试玩版</h2>
-        <button class="button gold" data-win-download type="button">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg> 下载试玩版
-        </button>
-      </div>
-      <progress data-win-progress aria-label="Windows 试玩版下载进度" max="100" value="0" hidden></progress>
-      <p class="status" data-win-status aria-live="polite"></p>
-    </section>
-    <section id="screenshots" class="gallery" aria-labelledby="screenshots-title">
-      <h2 id="screenshots-title">技能截图</h2>
-      <ul class="gallery-grid">
+  <a class="skip-link" href="#top">跳转到作品内容</a>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#top" aria-label="苔庭 · 最后一箭，返回顶部">
+        <span class="crest" aria-hidden="true"></span>
+        <span class="brand-name">苔庭<span>最后一箭</span></span>
+      </a>
+      <nav class="navigation" aria-label="作品导航">
+        <a href="#video" aria-current="location"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3Z"/></svg><span>实机演示</span></a>
+        <a href="#windows"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg><span>试玩下载</span></a>
+        <a href="#screenshots"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m3 18 6-5 4 3 4-6 4 5"/></svg><span>游戏截图</span></a>
+        <a href="#design"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h5"/></svg><span>设计思路</span></a>
+      </nav>
+    </aside>
+    <main class="layout" id="top">
+      <header class="heading">
+        <p>动作策划作品集 <span aria-hidden="true">/</span> 俯视角 Boss 战 Demo</p>
+        <h1>苔庭 <em>·</em> 最后一箭</h1>
+      </header>
+      <section id="video" class="feature" aria-labelledby="gameplay">
+        <div class="section-head">
+          <h2 id="gameplay">实机演示</h2>
+          <a class="button outline" href="./queen-fight.mp4" download="皇后战实机演示.mp4">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg> 下载原画视频
+          </a>
+        </div>
+        <div class="video-frame">
+          <video controls playsinline preload="metadata" aria-label="皇后战实机演示" poster="./queen-poster.jpg" src="./queen-fight-light.mp4"></video>
+        </div>
+      </section>
+
+      <section id="windows" class="windows" data-win-card aria-labelledby="windows-title">
+        <div class="windows-head">
+          <div class="download-info">
+            <div class="download-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg></div>
+            <div><h2 id="windows-title">Windows 试玩版</h2><p>64 位系统 · ZIP 压缩包 · 解压后运行 EXE</p></div>
+          </div>
+          <button class="button gold" data-win-download type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg> 下载试玩版
+          </button>
+        </div>
+        <progress data-win-progress aria-label="Windows 试玩版下载进度" max="100" value="0" hidden></progress>
+        <p class="status" data-win-status aria-live="polite"></p>
+      </section>
+
+      <section id="screenshots" class="gallery" aria-labelledby="screenshots-title">
+        <div class="section-head"><h2 id="screenshots-title">游戏截图</h2></div>
+        <ul class="gallery-grid">
         <li>
           <a class="shot" href="./shots/iai.webp" target="_blank" rel="noopener" aria-label="查看大图：居合斩爆开（在新标签页打开）">
             <img src="./shots/iai.webp" alt="第二阶段：角色以居合斩穿过皇后后，血色斩线爆开" width="960" height="600" loading="lazy" decoding="async">
-            <span class="shot-title">居合斩爆开<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
           </a>
         </li>
         <li>
           <a class="shot" href="./shots/bow-to-sword.webp" target="_blank" rel="noopener" aria-label="查看大图：弓切剑（在新标签页打开）">
             <img src="./shots/bow-to-sword.webp" alt="第二阶段：角色从弓切换到剑，朝皇后突进" width="960" height="600" loading="lazy" decoding="async">
-            <span class="shot-title">弓切剑<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
           </a>
         </li>
         <li>
           <a class="shot" href="./shots/sword-to-bow.webp" target="_blank" rel="noopener" aria-label="查看大图：剑切弓（在新标签页打开）">
             <img src="./shots/sword-to-bow.webp" alt="第二阶段：角色从剑切换到弓，后撤拉开距离" width="960" height="600" loading="lazy" decoding="async">
-            <span class="shot-title">剑切弓<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
           </a>
         </li>
         <li>
           <a class="shot" href="./shots/sword-ultimate.webp" target="_blank" rel="noopener" aria-label="查看大图：剑大招（在新标签页打开）">
             <img src="./shots/sword-ultimate.webp" alt="第一阶段：剑大招的血色切割线在皇后身边展开" width="960" height="600" loading="lazy" decoding="async">
-            <span class="shot-title">剑大招<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
           </a>
         </li>
         <li>
           <a class="shot" href="./shots/bow-ultimate.webp" target="_blank" rel="noopener" aria-label="查看大图：弓大招（在新标签页打开）">
             <img src="./shots/bow-ultimate.webp" alt="第二阶段：弓大招的血色箭矢和光轨飞向皇后" width="960" height="600" loading="lazy" decoding="async">
-            <span class="shot-title">弓大招<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
           </a>
         </li>
         <li>
           <a class="shot" href="./shots/royal-sword.webp" target="_blank" rel="noopener" aria-label="查看大图：皇后·王权剑（在新标签页打开）">
             <img src="./shots/royal-sword.webp" alt="第一阶段：皇后发动王权剑，棋盘上展开攻击演出" width="960" height="600" loading="lazy" decoding="async">
-            <span class="shot-title">皇后·王权剑<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
           </a>
         </li>
       </ul>
-    </section>
-  </main>
+      </section>
+
+      <section id="design" class="design" aria-labelledby="design-title">
+        <div class="section-head"><h2 id="design-title">设计思路</h2></div>
+        <div class="design-grid">
+          <article class="design-item">
+            <h3>衔接招式</h3>
+            <div class="design-copy">
+              <p>我希望弓与剑不是两套彼此独立的输出系统，而是围绕玩家与 Boss 的距离形成一个连续的战斗循环。因此，在有效的攻击衔接时机切换武器，可以直接触发带位移的攻击招式。</p>
+              <div class="link-moves">
+                <div class="link-move"><h4>剑 → 弓</h4><p>后跳并同时射出三支箭，在脱离近战威胁的过程中保持输出，由近战连击自然过渡到远程战斗。</p></div>
+                <div class="link-move"><h4>弓 → 剑</h4><p>向目标方向快速突进并发动半月斩，缩短远程输出结束到重新贴身攻击的空档。</p></div>
+              </div>
+              <p>以武器切换承载进攻与位移，让玩家能够根据 Boss 的出招节奏主动决定拉近或拉开距离，减少单纯追击和被动跑图的时间，提升招式之间的连贯性与战斗交互密度。</p>
+            </div>
+          </article>
+          <article class="design-item">
+            <h3>Boss 设计</h3>
+            <div class="design-copy">
+              <p>以国际象棋皇后为原型，把棋盘上的直线压迫、方向控制转化为冲撞、扫射激光与分身夹击等空间型攻击，使 Boss 的技能表现与场地主题保持一致。</p>
+              <p><strong>一阶段：建立认知。</strong> 以单次冲撞、单束激光、下砸及王权剑等技能，让玩家熟悉攻击前摇、危险范围和反击窗口。冲撞和落点在出手前锁定，预警范围与伤害判定对应，保证受击结果可以被理解。</p>
+              <p><strong>二阶段：打破惯性。</strong> 将单次冲撞升级为四连冲撞，激光由单束升级为四向扫射，并加入三连下砸与分身夹击。通过缩短攻击间隔、连续锁定以及组合不同的空间压力，要求玩家重新规划走位、管理闪避体力，并在技能间隙寻找进攻机会。转阶段的铸金演出、场景明暗与音乐变化同步提示战斗节奏的变化，而不是只提高 Boss 血量和伤害。</p>
+            </div>
+          </article>
+          <article class="design-item">
+            <h3>武器技能</h3>
+            <div class="design-copy">
+              <p>两把武器围绕<strong>距离、出手时机和风险收益</strong>建立差异化，避免远程武器成为无脑风筝的最优解。</p>
+              <p><strong>长剑：</strong> 以四段连击提供近身持续输出，利用首段突刺协助贴近目标；长按蓄力释放居合斩，以蓄力时间换取更长的突进距离和更强的爆发反馈。玩家需要判断 Boss 的后摇，选择继续连击、蓄力爆发或及时撤离。</p>
+              <p><strong>弓箭：</strong> 通过蓄力提高箭速与伤害，同时降低蓄力期间的移动速度，使射击时机成为有风险的选择。场上单箭限制鼓励瞄准与把握出手窗口，而非持续无成本射击。</p>
+              <p><strong>能量与大招：</strong> 将普攻命中与能量积累关联，剑大招强化近身连击，弓大招提供高爆发远程射击。鼓励玩家保持有效进攻，并根据 Boss 的站位及技能窗口选择合适的武器释放大招。配合顿帧、震屏、音效与特效强度变化，让不同技能的命中价值在表现上得到对应反馈。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script>
+    (() => {
+      const links = Array.from(document.querySelectorAll('.navigation a'));
+      const sections = links.map(link => document.querySelector(link.getAttribute('href')));
+      let pending = false;
+      const update = () => {
+        pending = false;
+        const navTop = window.innerWidth <= 800 ? 96 : 80;
+        let active = 0;
+        sections.forEach((section, i) => {
+          if (section.getBoundingClientRect().top <= navTop) active = i;
+        });
+        if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 4) active = sections.length - 1;
+        links.forEach((link, i) => {
+          if (i === active) link.setAttribute('aria-current', 'location');
+          else link.removeAttribute('aria-current');
+        });
+      };
+      const schedule = () => {
+        if (!pending) { pending = true; requestAnimationFrame(update); }
+      };
+      window.addEventListener('scroll', schedule, {passive:true});
+      window.addEventListener('resize', schedule, {passive:true});
+      window.addEventListener('load', schedule);
+      update();
+    })();
+  </script>
 </body>
 </html>
