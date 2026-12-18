@@ -1,3 +1,58 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark"><meta name="description" content="Godot 动作游戏作品：网页试玩与皇后战实机演示。"><title>格斗游戏 Demo｜网页试玩与实机演示</title><style>
-*{box-sizing:border-box}body{margin:0;padding:clamp(18px,4vw,48px);background:#131820;color:#edf1f5;font:16px/1.55 system-ui,"Microsoft YaHei",sans-serif}main{max-width:850px;margin:auto}h1{font-size:clamp(30px,6vw,46px);line-height:1.2;margin:6px 0 10px}p{margin:0 0 22px;color:#b9c4d0}video{display:block;width:100%;aspect-ratio:8/5;background:#0b0f14;border:1px solid #435161;border-radius:12px}nav{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}nav a{padding:10px 17px;border:1px solid #8395a9;color:#e7edf3;border-radius:8px;text-decoration:none}nav a:first-child{background:#c8e6ff;border-color:#c8e6ff;color:#101b27;font-weight:700}nav a:focus-visible{outline:3px solid #ffc56c;outline-offset:3px}h2{font-size:19px;margin:0}.video-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:26px 0 12px}.download{display:inline-block;padding:10px 15px;border-radius:8px;background:#ffc56c;color:#251704;text-decoration:none;font-weight:700}.download:hover{background:#ffda9e}.download:focus-visible{outline:3px solid #fff;outline-offset:3px}small{display:block;margin:14px 0;color:#b9c4d0}small a{color:#c8e6ff}
-</style><main><h1>格斗游戏 Demo</h1><p>Godot 俯视角动作游戏 · 皇后战</p><nav aria-label="作品入口"><a href="https://taiting-last-arrow.cheekyconch3.chatgpt.site/">开始游戏（电脑键鼠）</a><a href="./play/">轻量试玩（测试）</a><a href="https://github.com/zbrooo/action-game-portfolio">返回 GitHub 仓库</a></nav><div class="video-bar"><h2>60 秒实机演示</h2><a class="download" href="./queen-fight.mp4" download>↓ 下载原画 MP4 · 18.3 MB</a></div><video aria-label="皇后战实机演示" controls playsinline preload="metadata" poster="./queen-poster.jpg" src="./queen-fight-light.mp4"></video><small>网页默认播放轻量版</small></main></html>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="格斗游戏 Demo：剑弓衔接与两阶段皇后战。下载 Windows 版、网页试玩或观看实机演示。">
+  <meta property="og:title" content="格斗游戏 Demo">
+  <meta property="og:description" content="双武器切换 · 两阶段皇后战">
+  <meta property="og:image" content="https://zbrooo.github.io/action-game-portfolio/queen-poster.jpg">
+  <link rel="stylesheet" href="./assets/portfolio.css?v=1">
+  <script defer src="./assets/windows-download.js"></script>
+  <title>格斗游戏 Demo｜试玩与实机演示</title>
+</head>
+<body>
+  <header class="site-header wrap">
+    <a class="wordmark" href="./"><span class="mark" aria-hidden="true"></span> 格斗游戏 Demo</a>
+    <nav class="header-links" aria-label="页面导航"><a href="#gameplay">实机演示</a><a href="https://github.com/zbrooo/action-game-portfolio">GitHub</a></nav>
+  </header>
+  <main class="wrap">
+    <section class="hero panel" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> GODOT 俯视角动作游戏</p>
+        <h1 id="title">格斗游戏<span>Demo</span></h1>
+        <p class="hero-sub">剑弓衔接 · 两阶段皇后战</p>
+        <div class="hero-download" data-win-card>
+          <button class="btn btn-gold" type="button" data-win-download>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4" /></svg>
+            下载 Windows 试玩版
+          </button>
+          <p class="win-meta">Windows 64 位 · ZIP 57 MB · 无需安装 Godot</p>
+          <progress data-win-progress max="100" value="0" aria-label="Windows 版下载进度" hidden></progress>
+          <p class="status" data-win-status aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="web-banner panel" aria-label="网页试玩说明">
+      <div><p class="tag">备用方式</p><h2>网页试玩</h2>
+        <p>网页版可能明显卡顿，尤其是战斗中。想流畅体验，推荐下载 Windows 版。</p></div>
+      <a class="btn btn-quiet" href="./play/">打开网页试玩 <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <section id="gameplay" class="video-section" aria-labelledby="video-title">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span></span> GODOT 实机</p><h2 id="video-title">皇后战实机演示</h2></div>
+        <a class="btn btn-outline" href="./queen-fight.mp4" download>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4" /></svg>
+          下载原画 MP4 <small>18.3 MB</small>
+        </a>
+      </div>
+      <div class="video-frame"><video aria-label="60 秒皇后战实机演示" controls playsinline preload="none" poster="./queen-poster.jpg" src="./queen-fight-light.mp4"></video></div>
+      <p class="caption">约 60 秒 · 在线播放轻量版，可下载原画</p>
+    </section>
+  </main>
+  <footer class="footer wrap"><span>格斗游戏 Demo</span><a href="https://github.com/zbrooo/action-game-portfolio">GitHub 仓库 ↗</a></footer>
+</body>
+</html>
