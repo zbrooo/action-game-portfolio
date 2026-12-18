@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="动作游戏demo — 俯视角动作游戏策划作品集，包含皇后战实机演示、Windows 试玩版、游戏截图与战斗设计思路。">
+  <meta name="description" content="动作游戏demo — 俯视角动作游戏策划作品集，包含皇后战实机演示、Windows 试玩版、游戏截图、战斗设计思路、Boss 战拆解案与个人简历。">
   <title>动作游戏demo | 动作策划作品集</title>
-  <link rel="stylesheet" href="./assets/portfolio.css?v=portfolio-20261218">
+  <link rel="stylesheet" href="./assets/portfolio.css?v=portfolio-20261218-docs">
   <script defer src="./assets/windows-download.js"></script>
 </head>
 <body>
@@ -22,6 +22,8 @@
         <a href="#windows"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg><span>试玩下载</span></a>
         <a href="#screenshots"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m3 18 6-5 4 3 4-6 4 5"/></svg><span>游戏截图</span></a>
         <a href="#design"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h5"/></svg><span>设计思路</span></a>
+        <a href="#isshin-analysis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6"/></svg><span>只狼老年一心boss战拆解案</span></a>
+        <a href="#resume"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="9" r="2.5"/><path d="M8 16c0-2 1.8-3 4-3s4 1 4 3M8 18h8"/></svg><span>个人简历</span></a>
       </nav>
     </aside>
     <main class="layout" id="top">
@@ -124,16 +126,46 @@
           </article>
         </div>
       </section>
+
+      <section id="isshin-analysis" class="document-section" aria-labelledby="isshin-analysis-title">
+        <div class="section-head document-head">
+          <h2 id="isshin-analysis-title">只狼老年一心boss战拆解案</h2>
+          <div class="document-actions">
+            <a class="button outline" href="./isshin-boss-analysis.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 5h6v6m0-6-9 9M19 14v5H5V5h5"/></svg> 查看 PDF</a>
+            <a class="button outline" href="./isshin-boss-analysis.pdf" download="只狼老年苇名一心Boss战拆解报告.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg> 下载 PDF</a>
+          </div>
+        </div>
+        <div class="document-frame">
+          <iframe src="./isshin-boss-analysis.pdf#view=FitH" title="只狼老年一心boss战拆解案 PDF 预览" loading="lazy"></iframe>
+        </div>
+      </section>
+
+      <section id="resume" class="document-section" aria-labelledby="resume-title">
+        <div class="section-head document-head">
+          <h2 id="resume-title">个人简历</h2>
+          <div class="document-actions">
+            <a class="button outline" href="./resume.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 5h6v6m0-6-9 9M19 14v5H5V5h5"/></svg> 查看 PDF</a>
+            <a class="button outline" href="./resume.pdf" download="简历.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg> 下载 PDF</a>
+          </div>
+        </div>
+        <div class="document-frame">
+          <iframe src="./resume.pdf#view=FitH" title="个人简历 PDF 预览" loading="lazy"></iframe>
+        </div>
+      </section>
     </main>
   </div>
   <script>
     (() => {
       const links = Array.from(document.querySelectorAll('.navigation a'));
       const sections = links.map(link => document.querySelector(link.getAttribute('href')));
+      const sidebar = document.querySelector('.sidebar');
       let pending = false;
       const update = () => {
         pending = false;
-        const navTop = window.innerWidth <= 800 ? 96 : 80;
+        const mobile = window.innerWidth <= 800;
+        const offset = mobile ? Math.ceil(sidebar.getBoundingClientRect().height) + 18 : 26;
+        document.documentElement.style.setProperty('--nav-offset', `${offset}px`);
+        const navTop = mobile ? offset + 5 : 80;
         let active = 0;
         sections.forEach((section, i) => {
           if (section.getBoundingClientRect().top <= navTop) active = i;
@@ -150,6 +182,7 @@
       window.addEventListener('scroll', schedule, {passive:true});
       window.addEventListener('resize', schedule, {passive:true});
       window.addEventListener('load', schedule);
+      if ('ResizeObserver' in window) new ResizeObserver(schedule).observe(sidebar);
       update();
     })();
   </script>
