@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="dark">
   <meta name="description" content="动作游戏demo和拆解案 — 俯视角动作游戏策划作品集，包含皇后战实机演示、Windows 试玩版、游戏截图、战斗设计思路、Boss 战拆解案与个人简历。">
   <title>动作游戏demo和拆解案</title>
-  <link rel="stylesheet" href="./assets/portfolio.css?v=queen-phases-02">
+  <link rel="stylesheet" href="./assets/portfolio.css?v=combat-links-01">
   <script defer src="./assets/windows-download.js"></script>
 </head>
 <body>
@@ -22,6 +22,8 @@
         <a href="#windows"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg><span>试玩下载</span></a>
         <a href="#screenshots"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m3 18 6-5 4 3 4-6 4 5"/></svg><span>游戏截图</span></a>
         <a href="#design"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h5"/></svg><span>设计思路</span></a>
+        <a href="#combat-links"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h17m-4-4 4 4-4 4M21 17H4m4 4-4-4 4-4"/></svg><span>战斗机制</span></a>
+        <a href="#boss-phases"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l5 4 4-7 4 7 5-4-2 11H5zM6 20h12"/></svg><span>Boss 阶段对比</span></a>
         <a href="#isshin-analysis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6"/></svg><span>只狼老年一心boss战拆解案</span></a>
         <a href="#resume"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="9" r="2.5"/><path d="M8 16c0-2 1.8-3 4-3s4 1 4 3M8 18h8"/></svg><span>个人简历</span></a>
       </nav>
@@ -112,6 +114,53 @@
               </div>
               <p>以武器切换承载进攻与位移，让玩家能够根据 Boss 的出招节奏主动决定拉近或拉开距离，减少单纯追击和被动跑图的时间，提升招式之间的连贯性与战斗交互密度。</p>
             </div>
+          </article>
+          <article id="combat-links" class="design-item combat-links" aria-labelledby="links-title">
+            <h3 id="links-title">战斗机制</h3>
+            <div class="design-copy">
+              <p>出剑或放箭后 <strong>0.8 秒内</strong>切换武器，即使攻击落空也能触发衔接。两招最多位移 <strong>400 像素</strong>，遇到场地边界会提前停下。</p>
+            </div>
+            <div class="move-grid">
+              <figure class="phase-pair move-demo">
+                <figcaption>
+                  <h4>剑切弓 · 后跳齐射</h4>
+                  <button type="button" hidden aria-label="播放剑切弓 · 后跳齐射实机动图">播放</button>
+                  <a href="./mechanics/retreat.gif" target="_blank" rel="noopener" aria-label="放大查看剑切弓 · 后跳齐射实机动图">放大 <span aria-hidden="true">↗</span></a>
+                </figcaption>
+                <svg class="move-map" viewBox="0 0 400 126" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" role="img" aria-label="近身出剑后切弓，角色向左后跳，在空中向右侧的皇后射出三支箭">
+                  <path d="M255 49Q175 8 91 49m5-10-5 10 12 2" stroke="#eabe78"/>
+                  <text class="move-key" x="173" y="19">后跳 400 px</text>
+                  <g stroke="#ee8c88" stroke-width="1.5"><path d="m95 62 141-10-8-3m8 3-7 5M95 66h141l-8-4m8 4-8 4M95 70l141 10-7-5m7 5-8 3"/></g>
+                  <text class="move-attack" x="172" y="99">空中三箭齐射</text>
+                  <g transform="translate(65 60)" stroke="#ffda9c"><circle r="22" fill="#372b20" stroke-width="1.3"/><path d="M-7-14Q13 0-7 14L-12 0Z M-12 0H14m-4-4 4 4-4 4" /><text y="48">远程落点</text></g>
+                  <g transform="translate(282 60)" stroke="#b2c6da"><circle r="22" fill="#1a2330" stroke-width="1.3" stroke-dasharray="3 3"/><path d="m-6 3 13-15 6-1-1 6L-3 6M-10 0 0 10m-5-5-7 7m-2-2 4 4"/><text y="48">近战起手</text></g>
+                  <g transform="translate(359 60)" stroke="#b7c1d1"><path d="M-13-9l8 6 5-12 5 12 8-6-4 15H-9zM-8 11H8M-10 15H10"/><text y="48">Boss</text></g>
+                </svg>
+                <div class="phase-screen">
+                  <img loading="lazy" width="576" height="360" src="./mechanics/retreat.webp" alt="近身出剑后切弓，角色向左后跳，在空中向右侧的皇后射出三支箭">
+                </div>
+              </figure>
+              <figure class="phase-pair move-demo">
+                <figcaption>
+                  <h4>弓切剑 · 突进半月斩</h4>
+                  <button type="button" hidden aria-label="播放弓切剑 · 突进半月斩实机动图">播放</button>
+                  <a href="./mechanics/rush.gif" target="_blank" rel="noopener" aria-label="放大查看弓切剑 · 突进半月斩实机动图">放大 <span aria-hidden="true">↗</span></a>
+                </figcaption>
+                <svg class="move-map" viewBox="0 0 400 126" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" role="img" aria-label="远处放箭后切剑，角色沿箭的方向向右突进，贴近皇后并挥出半月斩">
+                  <path d="M92 49Q175 8 255 49m-5-10 5 10-12 2" stroke="#eabe78"/>
+                  <text class="move-key" x="173" y="19">突进 400 px</text>
+                  <path stroke="#ef9b90" stroke-width="1.5" d="M96 65h149l-8-4m8 4-8 4m-133-4-6-4m6 4-6 4"/><path fill="#fa867e" d="M297 27Q355 59 297 93Q334 59 297 27Z"/>
+                  <text class="move-attack" x="172" y="99">突进接半月斩</text>
+                  <g transform="translate(65 60)" stroke="#b2c6da"><circle r="22" fill="#1a2330" stroke-width="1.3" stroke-dasharray="3 3"/><path d="M-7-14Q13 0-7 14L-12 0Z M-12 0H14m-4-4 4 4-4 4" /><text y="48">远程起手</text></g>
+                  <g transform="translate(282 60)" stroke="#ffda9c"><circle r="22" fill="#372b20" stroke-width="1.3"/><path d="m-6 3 13-15 6-1-1 6L-3 6M-10 0 0 10m-5-5-7 7m-2-2 4 4"/><text y="48">近战落点</text></g>
+                  <g transform="translate(359 60)" stroke="#b7c1d1"><path d="M-13-9l8 6 5-12 5 12 8-6-4 15H-9zM-8 11H8M-10 15H10"/><text y="48">Boss</text></g>
+                </svg>
+                <div class="phase-screen">
+                  <img loading="lazy" width="576" height="360" src="./mechanics/rush.webp" alt="远处放箭后切剑，角色沿箭的方向向右突进，贴近皇后并挥出半月斩">
+                </div>
+              </figure>
+            </div>
+            <p class="move-note">实机演示 · 0.5 倍速</p>
           </article>
           <article class="design-item boss-design">
             <h3>Boss 设计</h3>
@@ -236,11 +285,12 @@
         });
       }
 
-      // Each split-screen GIF keeps the two attacks in sync, including the recovery time.
+      // Only load combat demos while their frames are visible.
       document.querySelectorAll('.phase-pair').forEach(pair => {
         const screen = pair.querySelector('.phase-screen');
         const control = pair.querySelector('button');
         const name = pair.querySelector('h4').textContent;
+        const suffix = pair.classList.contains('move-demo') ? '实机动图' : '对比动图';
         const url = pair.querySelector('a').href;
         let visible = !canObserve;
         let enabled = canObserve && !reducedMotion.matches;
@@ -249,7 +299,7 @@
         function render() {
           const play = visible && enabled && !document.hidden;
           control.textContent = play ? '停止' : '播放';
-          control.setAttribute('aria-label', control.textContent + name + '对比动图');
+          control.setAttribute('aria-label', control.textContent + name + suffix);
           if (!play) {
             motion?.remove();
             motion = null;
@@ -330,10 +380,11 @@
         const mobile = window.innerWidth <= 800;
         const offset = mobile ? Math.ceil(sidebar.getBoundingClientRect().height) + 18 : 26;
         document.documentElement.style.setProperty('--nav-offset', `${offset}px`);
-        const navTop = mobile ? offset + 5 : 80;
+        const navTop = mobile ? offset + 20 : 80;
         let active = 0;
         sections.forEach((section, i) => {
-          if (section.getBoundingClientRect().top <= navTop) active = i;
+          const bounds = section.getBoundingClientRect();
+          if (bounds.top <= navTop && (!section.matches('#combat-links, #boss-phases') || bounds.bottom > navTop)) active = i;
         });
         if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 4) active = sections.length - 1;
         links.forEach((link, i) => {
