@@ -8,6 +8,21 @@
   <title>动作游戏demo和拆解案</title>
   <link rel="stylesheet" href="./assets/portfolio.css?v=design-merged-01">
   <script defer src="./assets/windows-download.js"></script>
+  <style>
+    #video .video-frame { position: relative; }
+    #video .video-play {
+      position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+      display: grid; place-items: center;
+      width: clamp(52px, 8vw, 84px); aspect-ratio: 1;
+      padding: 0; border: 1.5px solid #f9edd7; border-radius: 50%;
+      background: #151212b8; color: #fff5e5; cursor: pointer;
+      box-shadow: 0 5px 22px #0007;
+    }
+    #video .video-play:hover { background: #151212ed; }
+    #video .video-play:focus-visible { outline: 2px solid #f9d08d; outline-offset: 4px; }
+    #video .video-play svg { width: 40%; height: 40%; fill: currentColor; }
+    #video .video-play[hidden] { display: none; }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#top">跳转到作品内容</a>
@@ -40,6 +55,7 @@
         </div>
         <div class="video-frame">
           <video controls playsinline preload="metadata" aria-label="皇后战实机演示" poster="./shots/iai.webp" src="./queen-fight-light.mp4"></video>
+          <button class="video-play" type="button" aria-label="播放皇后战实机演示" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4.5 20 12 8 19.5Z"/></svg></button>
         </div>
       </section>
 
@@ -260,6 +276,29 @@
   </div>
   <script>
     (() => {
+
+      const battleVideo = document.querySelector('#video video');
+      const battlePlay = document.querySelector('#video .video-play');
+      if (battleVideo && battlePlay) {
+        const syncBattlePlay = () => {
+          battlePlay.hidden = !battleVideo.paused && !battleVideo.ended;
+        };
+        ['play', 'playing', 'pause', 'ended'].forEach(event => {
+          battleVideo.addEventListener(event, syncBattlePlay);
+        });
+        battlePlay.addEventListener('click', async () => {
+          const restoreFocus = document.activeElement === battlePlay;
+          try {
+            await battleVideo.play();
+            if (restoreFocus && (document.activeElement === battlePlay || document.activeElement === document.body)) {
+              battleVideo.focus({ preventScroll: true });
+            }
+          } catch {
+            syncBattlePlay();
+          }
+        });
+        syncBattlePlay();
+      }
 
       const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
       const canObserve = 'IntersectionObserver' in window;
