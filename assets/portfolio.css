@@ -121,3 +121,8 @@ progress[hidden],.status:empty{display:none}
   .document-frame{padding:3px}
   .document-frame iframe{border-radius:6px}
 }
+
+/* Real gameplay loops and full-page resume preview. */
+.shot picture{display:block}
+.resume-page{display:block;width:100%;max-width:820px;margin-inline:auto;overflow:hidden;border-radius:8px;background:#fff}
+.resume-page img{display:block;width:100%;height:auto}
