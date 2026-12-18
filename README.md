@@ -1,3 +1,5 @@
-# 动作游戏demo
+# 苔庭 · 最后一箭
 
-## [试玩与展示](https://zbrooo.github.io/action-game-portfolio/?v=290896d8)
+俯视角动作游戏策划作品集。
+
+**[打开完整 Demo 展示页](https://zbrooo.github.io/action-game-portfolio/)**
