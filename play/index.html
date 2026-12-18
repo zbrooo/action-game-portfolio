@@ -2,55 +2,35 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="网页试玩皇后战；如遇卡顿，建议下载 Windows 试玩版。">
-  <link rel="icon" href="./game/game.icon.png">
-  <link rel="stylesheet" href="../assets/portfolio.css?v=1">
-  <script defer src="./game-info.js?v=light-1"></script>
-  <script defer src="./game/game.js"></script>
-  <script defer src="./play.js?v=light-1"></script>
+  <meta name="description" content="格斗游戏 Demo：皇后战实机演示与 Windows 试玩版。">
+  <title>格斗游戏 Demo</title>
+  <link rel="stylesheet" href="../assets/portfolio.css?v=video-first">
   <script defer src="../assets/windows-download.js"></script>
-  <title>格斗游戏 Demo｜网页试玩</title>
 </head>
-<body class="play-page">
-  <header class="site-header wrap">
-    <a class="wordmark" href="../"><span class="mark" aria-hidden="true"></span> 格斗游戏 Demo</a>
-    <nav class="header-links" aria-label="页面导航"><a href="../">返回作品页</a><a href="../#gameplay">实机演示</a></nav>
-  </header>
-  <main class="wrap">
-    <div class="page-title"><p class="eyebrow"><span></span> 皇后战 · 电脑键鼠</p><h1>网页试玩</h1></div>
-    <section class="install panel" data-win-card aria-labelledby="install-title">
-      <div><p class="tag">推荐 Windows 版</p><h2 id="install-title">网页版可能明显卡顿</h2>
-        <p>战斗中如果掉帧或输入不跟手，建议下载试玩版。解压后双击 <code>FightDemo.exe</code> 即可开始游戏。</p></div>
-      <div class="install-action">
-        <button class="btn btn-gold" type="button" data-win-download>
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4" /></svg>
-          下载 Windows 试玩版
-        </button>
-        <p class="win-meta">Windows 64 位 · ZIP 57 MB</p>
-        <progress data-win-progress max="100" value="0" aria-label="Windows 版下载进度" hidden></progress>
-        <p class="status" data-win-status aria-live="polite"></p>
+<body>
+  <main class="layout">
+    <header class="heading"><span class="crest" aria-hidden="true"></span><h1>格斗游戏 <em>Demo</em></h1></header>
+    <section id="video" class="card feature" aria-labelledby="gameplay">
+      <div class="section-head">
+        <h2 id="gameplay">实机演示</h2>
+        <a class="button outline" href="../queen-fight.mp4" download="皇后战实机演示.mp4">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg> 下载原画 MP4
+        </a>
       </div>
+      <video controls playsinline preload="none" aria-label="皇后战实机演示" poster="../queen-poster.jpg" src="../queen-fight-light.mp4"></video>
     </section>
-    <section class="game-panel panel" aria-label="网页游戏">
-      <div class="game-chrome"><span><i aria-hidden="true"></i> 浏览器预览</span><span>键盘 + 鼠标</span></div>
-      <div id="screen" aria-label="格斗游戏 Demo 游戏画面">
-        <canvas id="canvas" width="960" height="600" tabindex="0" aria-label="游戏画布"></canvas>
-        <div id="entry">
-          <div class="boot">
-            <span class="boot-mark" aria-hidden="true"></span>
-            <p class="eyebrow">THE QUEEN'S ARENA</p>
-            <p class="boot-title">皇后战</p>
-            <button class="btn btn-gold" type="button" id="play">开始游戏 <span aria-hidden="true">↗</span></button>
-            <p id="note" role="status" aria-live="polite"></p>
-            <progress id="progress" value="0" max="100" aria-label="游戏加载进度" hidden></progress>
-          </div>
-        </div>
+    <section id="windows" class="card windows" data-win-card aria-labelledby="windows-title">
+      <div class="windows-head">
+        <h2 id="windows-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3zM3 7V4h18v3M9 12h6"/></svg> Windows 试玩版</h2>
+        <button class="button gold" data-win-download type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg> 下载试玩版
+        </button>
       </div>
-      <div class="game-controls"><a href="../#gameplay">返回观看实机演示 ↗</a><button class="btn btn-outline" id="full" type="button" disabled hidden>全屏</button></div>
+      <progress data-win-progress aria-label="Windows 试玩版下载进度" max="100" value="0" hidden></progress>
+      <p class="status" data-win-status aria-live="polite"></p>
     </section>
   </main>
-  <footer class="footer wrap"><span>格斗游戏 Demo</span><a href="./credits.html">引擎与字体许可 ↗</a></footer>
 </body>
 </html>

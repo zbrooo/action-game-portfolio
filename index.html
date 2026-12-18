@@ -4,55 +4,33 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="格斗游戏 Demo：剑弓衔接与两阶段皇后战。下载 Windows 版、网页试玩或观看实机演示。">
-  <meta property="og:title" content="格斗游戏 Demo">
-  <meta property="og:description" content="双武器切换 · 两阶段皇后战">
-  <meta property="og:image" content="https://zbrooo.github.io/action-game-portfolio/queen-poster.jpg">
-  <link rel="stylesheet" href="./assets/portfolio.css?v=1">
+  <meta name="description" content="格斗游戏 Demo：皇后战实机演示与 Windows 试玩版。">
+  <title>格斗游戏 Demo</title>
+  <link rel="stylesheet" href="./assets/portfolio.css?v=video-first">
   <script defer src="./assets/windows-download.js"></script>
-  <title>格斗游戏 Demo｜试玩与实机演示</title>
 </head>
 <body>
-  <header class="site-header wrap">
-    <a class="wordmark" href="./"><span class="mark" aria-hidden="true"></span> 格斗游戏 Demo</a>
-    <nav class="header-links" aria-label="页面导航"><a href="#gameplay">实机演示</a><a href="https://github.com/zbrooo/action-game-portfolio">GitHub</a></nav>
-  </header>
-  <main class="wrap">
-    <section class="hero panel" aria-labelledby="title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span></span> GODOT 俯视角动作游戏</p>
-        <h1 id="title">格斗游戏<span>Demo</span></h1>
-        <p class="hero-sub">剑弓衔接 · 两阶段皇后战</p>
-        <div class="hero-download" data-win-card>
-          <button class="btn btn-gold" type="button" data-win-download>
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4" /></svg>
-            下载 Windows 试玩版
-          </button>
-          <p class="win-meta">Windows 64 位 · ZIP 57 MB · 无需安装 Godot</p>
-          <progress data-win-progress max="100" value="0" aria-label="Windows 版下载进度" hidden></progress>
-          <p class="status" data-win-status aria-live="polite"></p>
-        </div>
-      </div>
-    </section>
-
-    <section class="web-banner panel" aria-label="网页试玩说明">
-      <div><p class="tag">备用方式</p><h2>网页试玩</h2>
-        <p>网页版可能明显卡顿，尤其是战斗中。想流畅体验，推荐下载 Windows 版。</p></div>
-      <a class="btn btn-quiet" href="./play/">打开网页试玩 <span aria-hidden="true">↗</span></a>
-    </section>
-
-    <section id="gameplay" class="video-section" aria-labelledby="video-title">
-      <div class="section-heading">
-        <div><p class="eyebrow"><span></span> GODOT 实机</p><h2 id="video-title">皇后战实机演示</h2></div>
-        <a class="btn btn-outline" href="./queen-fight.mp4" download>
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4" /></svg>
-          下载原画 MP4 <small>18.3 MB</small>
+  <main class="layout">
+    <header class="heading"><span class="crest" aria-hidden="true"></span><h1>格斗游戏 <em>Demo</em></h1></header>
+    <section id="video" class="card feature" aria-labelledby="gameplay">
+      <div class="section-head">
+        <h2 id="gameplay">实机演示</h2>
+        <a class="button outline" href="./queen-fight.mp4" download="皇后战实机演示.mp4">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg> 下载原画 MP4
         </a>
       </div>
-      <div class="video-frame"><video aria-label="60 秒皇后战实机演示" controls playsinline preload="none" poster="./queen-poster.jpg" src="./queen-fight-light.mp4"></video></div>
-      <p class="caption">约 60 秒 · 在线播放轻量版，可下载原画</p>
+      <video controls playsinline preload="none" aria-label="皇后战实机演示" poster="./queen-poster.jpg" src="./queen-fight-light.mp4"></video>
+    </section>
+    <section id="windows" class="card windows" data-win-card aria-labelledby="windows-title">
+      <div class="windows-head">
+        <h2 id="windows-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3zM3 7V4h18v3M9 12h6"/></svg> Windows 试玩版</h2>
+        <button class="button gold" data-win-download type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg> 下载试玩版
+        </button>
+      </div>
+      <progress data-win-progress aria-label="Windows 试玩版下载进度" max="100" value="0" hidden></progress>
+      <p class="status" data-win-status aria-live="polite"></p>
     </section>
   </main>
-  <footer class="footer wrap"><span>格斗游戏 Demo</span><a href="https://github.com/zbrooo/action-game-portfolio">GitHub 仓库 ↗</a></footer>
 </body>
 </html>
