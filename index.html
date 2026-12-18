@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <meta name="description" content="动作游戏demo — 俯视角动作游戏策划作品集，包含皇后战实机演示、Windows 试玩版、游戏动图、战斗设计思路、Boss 战拆解案与个人简历。">
+  <meta name="description" content="动作游戏demo — 俯视角动作游戏策划作品集，包含皇后战实机演示、Windows 试玩版、游戏截图、战斗设计思路、Boss 战拆解案与个人简历。">
   <title>动作游戏demo | 动作策划作品集</title>
-  <link rel="stylesheet" href="./assets/portfolio.css?v=portfolio-20261218-gifs">
+  <link rel="stylesheet" href="./assets/portfolio.css?v=portfolio-20261218-hover-gifs">
   <script defer src="./assets/windows-download.js"></script>
 </head>
 <body>
@@ -20,7 +20,7 @@
       <nav class="navigation" aria-label="作品导航">
         <a href="#video" aria-current="location"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3Z"/></svg><span>实机演示</span></a>
         <a href="#windows"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg><span>试玩下载</span></a>
-        <a href="#screenshots"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m3 18 6-5 4 3 4-6 4 5"/></svg><span>游戏动图</span></a>
+        <a href="#screenshots"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m3 18 6-5 4 3 4-6 4 5"/></svg><span>游戏截图</span></a>
         <a href="#design"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h5"/></svg><span>设计思路</span></a>
         <a href="#isshin-analysis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6"/></svg><span>只狼老年一心boss战拆解案</span></a>
         <a href="#resume"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="9" r="2.5"/><path d="M8 16c0-2 1.8-3 4-3s4 1 4 3M8 18h8"/></svg><span>个人简历</span></a>
@@ -58,54 +58,36 @@
       </section>
 
       <section id="screenshots" class="gallery" aria-labelledby="screenshots-title">
-        <div class="section-head"><h2 id="screenshots-title">游戏动图</h2></div>
+        <div class="section-head"><h2 id="screenshots-title">游戏截图 <span class="gallery-hint">（鼠标放上去就可以预览动图）</span></h2></div>
         <ul class="gallery-grid">
         <li>
           <a class="shot" href="./shots/iai.gif" target="_blank" rel="noopener" aria-label="查看动图：居合斩爆开（在新标签页打开）">
-            <picture>
-              <source media="(prefers-reduced-motion: reduce)" srcset="./shots/iai.webp">
-              <img src="./shots/iai.gif" alt="第二阶段：角色以居合斩穿过皇后后，血色斩线爆开" width="400" height="250" loading="lazy" decoding="async">
-            </picture>
+            <img src="./shots/iai.webp" data-gif="./shots/iai.gif" alt="第二阶段：角色以居合斩穿过皇后后，血色斩线爆开" width="960" height="600" loading="lazy" decoding="async">
           </a>
         </li>
         <li>
           <a class="shot" href="./shots/bow-to-sword.gif" target="_blank" rel="noopener" aria-label="查看动图：弓切剑（在新标签页打开）">
-            <picture>
-              <source media="(prefers-reduced-motion: reduce)" srcset="./shots/bow-to-sword.webp">
-              <img src="./shots/bow-to-sword.gif" alt="第二阶段：角色从弓切换到剑，朝皇后突进" width="400" height="250" loading="lazy" decoding="async">
-            </picture>
+            <img src="./shots/bow-to-sword.webp" data-gif="./shots/bow-to-sword.gif" alt="第二阶段：角色从弓切换到剑，朝皇后突进" width="960" height="600" loading="lazy" decoding="async">
           </a>
         </li>
         <li>
           <a class="shot" href="./shots/sword-to-bow.gif" target="_blank" rel="noopener" aria-label="查看动图：剑切弓（在新标签页打开）">
-            <picture>
-              <source media="(prefers-reduced-motion: reduce)" srcset="./shots/sword-to-bow.webp">
-              <img src="./shots/sword-to-bow.gif" alt="第二阶段：角色从剑切换到弓，后撤拉开距离" width="400" height="250" loading="lazy" decoding="async">
-            </picture>
+            <img src="./shots/sword-to-bow.webp" data-gif="./shots/sword-to-bow.gif" alt="第二阶段：角色从剑切换到弓，后撤拉开距离" width="960" height="600" loading="lazy" decoding="async">
           </a>
         </li>
         <li>
           <a class="shot" href="./shots/sword-ultimate.gif" target="_blank" rel="noopener" aria-label="查看动图：剑大招（在新标签页打开）">
-            <picture>
-              <source media="(prefers-reduced-motion: reduce)" srcset="./shots/sword-ultimate.webp">
-              <img src="./shots/sword-ultimate.gif" alt="第一阶段：剑大招的血色切割线在皇后身边展开" width="400" height="250" loading="lazy" decoding="async">
-            </picture>
+            <img src="./shots/sword-ultimate.webp" data-gif="./shots/sword-ultimate.gif" alt="第一阶段：剑大招的血色切割线在皇后身边展开" width="960" height="600" loading="lazy" decoding="async">
           </a>
         </li>
         <li>
           <a class="shot" href="./shots/bow-ultimate.gif" target="_blank" rel="noopener" aria-label="查看动图：弓大招（在新标签页打开）">
-            <picture>
-              <source media="(prefers-reduced-motion: reduce)" srcset="./shots/bow-ultimate.webp">
-              <img src="./shots/bow-ultimate.gif" alt="第二阶段：弓大招的血色箭矢和光轨飞向皇后" width="400" height="250" loading="lazy" decoding="async">
-            </picture>
+            <img src="./shots/bow-ultimate.webp" data-gif="./shots/bow-ultimate.gif" alt="第二阶段：弓大招的血色箭矢和光轨飞向皇后" width="960" height="600" loading="lazy" decoding="async">
           </a>
         </li>
         <li>
           <a class="shot" href="./shots/royal-sword.gif" target="_blank" rel="noopener" aria-label="查看动图：皇后·王权剑（在新标签页打开）">
-            <picture>
-              <source media="(prefers-reduced-motion: reduce)" srcset="./shots/royal-sword.webp">
-              <img src="./shots/royal-sword.gif" alt="第一阶段：皇后发动王权剑，棋盘上展开攻击演出" width="400" height="250" loading="lazy" decoding="async">
-            </picture>
+            <img src="./shots/royal-sword.webp" data-gif="./shots/royal-sword.gif" alt="第一阶段：皇后发动王权剑，棋盘上展开攻击演出" width="960" height="600" loading="lazy" decoding="async">
           </a>
         </li>
       </ul>
@@ -176,6 +158,31 @@
   </div>
   <script>
     (() => {
+
+      document.querySelectorAll('.shot img[data-gif]').forEach(img => {
+        const link = img.closest('.shot');
+        const still = img.getAttribute('src');
+        const gif = img.dataset.gif;
+        const show = () => {
+          if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            img.setAttribute('src', gif);
+          }
+        };
+        const hide = () => img.setAttribute('src', still);
+        link.addEventListener('pointerenter', event => {
+          if (event.pointerType === 'mouse' || event.pointerType === 'pen') show();
+        });
+        link.addEventListener('pointerleave', hide);
+        link.addEventListener('focus', () => {
+          if (link.matches(':focus-visible')) show();
+        });
+        link.addEventListener('blur', () => {
+          if (!link.matches(':hover')) hide();
+        });
+        img.addEventListener('error', () => {
+          if (img.getAttribute('src') === gif) hide();
+        });
+      });
       const links = Array.from(document.querySelectorAll('.navigation a'));
       const sections = links.map(link => document.querySelector(link.getAttribute('href')));
       const sidebar = document.querySelector('.sidebar');
