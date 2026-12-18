@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="dark">
   <meta name="description" content="动作游戏demo和拆解案 — 俯视角动作游戏策划作品集，包含皇后战实机演示、Windows 试玩版、游戏截图、战斗设计思路、Boss 战拆解案与个人简历。">
   <title>动作游戏demo和拆解案</title>
-  <link rel="stylesheet" href="./assets/portfolio.css?v=combat-links-01">
+  <link rel="stylesheet" href="./assets/portfolio.css?v=design-merged-01">
   <script defer src="./assets/windows-download.js"></script>
 </head>
 <body>
@@ -22,7 +22,7 @@
         <a href="#windows"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg><span>试玩下载</span></a>
         <a href="#screenshots"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m3 18 6-5 4 3 4-6 4 5"/></svg><span>游戏截图</span></a>
         <a href="#design"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h5"/></svg><span>设计思路</span></a>
-        <a href="#combat-links"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h17m-4-4 4 4-4 4M21 17H4m4 4-4-4 4-4"/></svg><span>战斗机制</span></a>
+
         <a href="#boss-phases"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l5 4 4-7 4 7 5-4-2 11H5zM6 20h12"/></svg><span>Boss 阶段对比</span></a>
         <a href="#isshin-analysis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6"/></svg><span>只狼老年一心boss战拆解案</span></a>
         <a href="#resume"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="12" cy="9" r="2.5"/><path d="M8 16c0-2 1.8-3 4-3s4 1 4 3M8 18h8"/></svg><span>个人简历</span></a>
@@ -104,8 +104,8 @@
       <section id="design" class="design" aria-labelledby="design-title">
         <div class="section-head"><h2 id="design-title">设计思路</h2></div>
         <div class="design-grid">
-          <article class="design-item">
-            <h3>衔接招式</h3>
+          <article class="design-item combat-links" aria-labelledby="links-title">
+            <h3 id="links-title">衔接招式</h3>
             <div class="design-copy">
               <p>我希望弓与剑不是两套彼此独立的输出系统，而是围绕玩家与 Boss 的距离形成一个连续的战斗循环。因此，在有效的攻击衔接时机切换武器，可以直接触发带位移的攻击招式。</p>
               <div class="link-moves">
@@ -114,10 +114,7 @@
               </div>
               <p>以武器切换承载进攻与位移，让玩家能够根据 Boss 的出招节奏主动决定拉近或拉开距离，减少单纯追击和被动跑图的时间，提升招式之间的连贯性与战斗交互密度。</p>
             </div>
-          </article>
-          <article id="combat-links" class="design-item combat-links" aria-labelledby="links-title">
-            <h3 id="links-title" style="grid-column:1/-1">战斗机制</h3>
-            <div class="move-grid">
+            <div class="move-grid" id="combat-links">
               <figure class="phase-pair move-demo">
                 <figcaption>
                   <h4>剑切弓 · 后跳齐射</h4>
@@ -381,7 +378,7 @@
         let active = 0;
         sections.forEach((section, i) => {
           const bounds = section.getBoundingClientRect();
-          if (bounds.top <= navTop && (!section.matches('#combat-links, #boss-phases') || bounds.bottom > navTop)) active = i;
+          if (bounds.top <= navTop && (section.id !== 'boss-phases' || bounds.bottom > navTop)) active = i;
         });
         if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 4) active = sections.length - 1;
         links.forEach((link, i) => {
